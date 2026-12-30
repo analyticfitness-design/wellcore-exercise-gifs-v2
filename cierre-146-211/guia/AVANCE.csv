@@ -1,0 +1,423 @@
+﻿Número,Músculo,Ejercicio,Versión,Estado,Archivo,Nota,Hilo
+1,Pierna,Sentadilla con barra,Hombre,Pasó las dos revisiones; en el PR 4,sentadilla-con-barra,,1 al 80
+1,Pierna,Sentadilla con barra,Mujer,Ya estaba en el banco,,,1 al 80
+2,Pierna,Zancada con mancuernas al frente,Hombre,Ya estaba en el banco,,,1 al 80
+2,Pierna,Zancada con mancuernas al frente,Mujer,Por hacer,,,1 al 80
+3,Pierna,Aducción de cadera en polea,Hombre,Por hacer,,,1 al 80
+3,Pierna,Aducción de cadera en polea,Mujer,Ya estaba en el banco,,,1 al 80
+4,Pierna,Pantorrillas en prensa de pierna,Hombre,Ya estaba en el banco,,,1 al 80
+4,Pierna,Pantorrillas en prensa de pierna,Mujer,Por hacer,,,1 al 80
+5,Pierna,Sentadilla hack,Hombre,Por hacer,,,1 al 80
+5,Pierna,Sentadilla hack,Mujer,Ya estaba en el banco,,,1 al 80
+6,Pierna,Sentadilla sumo con mancuerna,Hombre,Por hacer,,,1 al 80
+6,Pierna,Sentadilla sumo con mancuerna,Mujer,Ya estaba en el banco,,,1 al 80
+7,Pierna,Zancada dinámica,Hombre,Ya estaba en el banco,,,1 al 80
+7,Pierna,Zancada dinámica,Mujer,Por hacer,,,1 al 80
+8,Pierna,Zancada en Smith,Hombre,Ya estaba en el banco,,,1 al 80
+8,Pierna,Zancada en Smith,Mujer,Por hacer,,,1 al 80
+9,Pierna,Air lunge (Bret Contreras),Hombre,Por hacer,,,1 al 80
+9,Pierna,Air lunge (Bret Contreras),Mujer,Por hacer,,,1 al 80
+10,Pierna,Avanzada con barra trasera,Hombre,Por hacer,,,1 al 80
+10,Pierna,Avanzada con barra trasera,Mujer,Por hacer,,,1 al 80
+11,Pierna,Hack squat a una pierna,Hombre,Por hacer,,,1 al 80
+11,Pierna,Hack squat a una pierna,Mujer,Por hacer,,,1 al 80
+12,Pierna,Sissy squat,Hombre,Por hacer,,,1 al 80
+12,Pierna,Sissy squat,Mujer,Por hacer,,,1 al 80
+13,Pierna,Step up en V squat,Hombre,Por hacer,,,1 al 80
+13,Pierna,Step up en V squat,Mujer,Por hacer,,,1 al 80
+14,Pierna,V squat,Hombre,Por hacer,,,1 al 80
+14,Pierna,V squat,Mujer,Por hacer,,,1 al 80
+15,Pierna,V squat inversa,Hombre,Por hacer,,,1 al 80
+15,Pierna,V squat inversa,Mujer,Por hacer,,,1 al 80
+16,Pierna,Elevación de punta de pie (tibial),Hombre,Por hacer,,,1 al 80
+16,Pierna,Elevación de punta de pie (tibial),Mujer,Por hacer,,,1 al 80
+17,Pierna,Elevación de talón a una pierna,Hombre,Por hacer,,,1 al 80
+17,Pierna,Elevación de talón a una pierna,Mujer,Por hacer,,,1 al 80
+18,Pierna,Pistol squat,Hombre,Por hacer,,,1 al 80
+18,Pierna,Pistol squat,Mujer,Por hacer,,,1 al 80
+19,Pierna,Sentadilla con banda,Hombre,Por hacer,,,1 al 80
+19,Pierna,Sentadilla con banda,Mujer,Por hacer,,,1 al 80
+20,Pierna,Sentadilla con cinturón,Hombre,Ya estaba en el banco,,,1 al 80
+20,Pierna,Sentadilla con cinturón,Mujer,Por hacer,,,1 al 80
+21,Pierna,Sentadilla con talones elevados,Hombre,Por hacer,,,1 al 80
+21,Pierna,Sentadilla con talones elevados,Mujer,Por hacer,,,1 al 80
+22,Pierna,Sentadilla frontal con barra,Hombre,Ya estaba en el banco,,,1 al 80
+22,Pierna,Sentadilla frontal con barra,Mujer,Por hacer,,,1 al 80
+23,Pierna,Sentadilla frontal en polea,Hombre,Por hacer,,,1 al 80
+23,Pierna,Sentadilla frontal en polea,Mujer,Ya estaba en el banco,,,1 al 80
+24,Pierna,Sentadilla step down,Hombre,Ya estaba en el banco,,,1 al 80
+24,Pierna,Sentadilla step down,Mujer,Por hacer,,,1 al 80
+25,Pierna,Sentadilla sumo sin peso,Hombre,Por hacer,,,1 al 80
+25,Pierna,Sentadilla sumo sin peso,Mujer,Por hacer,,,1 al 80
+26,Pierna,Step up lateral,Hombre,Por hacer,,,1 al 80
+26,Pierna,Step up lateral,Mujer,Por hacer,,,1 al 80
+27,Pierna,Zancada caminando con mancuernas,Hombre,Por hacer,,,1 al 80
+27,Pierna,Zancada caminando con mancuernas,Mujer,Por hacer,,,1 al 80
+28,Pierna,Zancada curtsy con mancuerna,Hombre,Por hacer,,,1 al 80
+28,Pierna,Zancada curtsy con mancuerna,Mujer,Ya estaba en el banco,,,1 al 80
+29,Pierna,Zancada inversa,Hombre,Ya estaba en el banco,,,1 al 80
+29,Pierna,Zancada inversa,Mujer,Por hacer,,,1 al 80
+30,Pierna,Zancada lateral con barra,Hombre,Por hacer,,,1 al 80
+30,Pierna,Zancada lateral con barra,Mujer,Ya estaba en el banco,,,1 al 80
+31,Pierna,Zancada lateral con mancuerna,Hombre,Ya estaba en el banco,,,1 al 80
+31,Pierna,Zancada lateral con mancuerna,Mujer,Por hacer,,,1 al 80
+32,Glúteo e isquiotibiales,Patada diagonal en polea,Hombre,Por hacer,,,1 al 80
+32,Glúteo e isquiotibiales,Patada diagonal en polea,Mujer,Ya estaba en el banco,,,1 al 80
+33,Glúteo e isquiotibiales,Puente de glúteo con barra,Hombre,Por hacer,,,1 al 80
+33,Glúteo e isquiotibiales,Puente de glúteo con barra,Mujer,Ya estaba en el banco,,,1 al 80
+34,Glúteo e isquiotibiales,Pull through en polea,Hombre,Por hacer,,,1 al 80
+34,Glúteo e isquiotibiales,Pull through en polea,Mujer,Ya estaba en el banco,,,1 al 80
+35,Glúteo e isquiotibiales,Buenos días en V squat,Hombre,Por hacer,,,1 al 80
+35,Glúteo e isquiotibiales,Buenos días en V squat,Mujer,Por hacer,,,1 al 80
+36,Glúteo e isquiotibiales,Clamshell con mancuerna,Hombre,Por hacer,,,1 al 80
+36,Glúteo e isquiotibiales,Clamshell con mancuerna,Mujer,Por hacer,,,1 al 80
+37,Glúteo e isquiotibiales,Curl femoral con pelota de estabilidad,Hombre,Por hacer,,,1 al 80
+37,Glúteo e isquiotibiales,Curl femoral con pelota de estabilidad,Mujer,Por hacer,,,1 al 80
+38,Glúteo e isquiotibiales,Extensión de espalda horizontal,Hombre,Por hacer,,,1 al 80
+38,Glúteo e isquiotibiales,Extensión de espalda horizontal,Mujer,Por hacer,,,1 al 80
+39,Glúteo e isquiotibiales,Hip thrust de pie en máquina,Hombre,Por hacer,,,1 al 80
+39,Glúteo e isquiotibiales,Hip thrust de pie en máquina,Mujer,Por hacer,,,1 al 80
+40,Glúteo e isquiotibiales,Peso muerto con agarre V en belt squat,Hombre,Por hacer,,,1 al 80
+40,Glúteo e isquiotibiales,Peso muerto con agarre V en belt squat,Mujer,Por hacer,,,1 al 80
+41,Glúteo e isquiotibiales,Reverse hyper en máquina,Hombre,Por hacer,,,1 al 80
+41,Glúteo e isquiotibiales,Reverse hyper en máquina,Mujer,Por hacer,,,1 al 80
+42,Glúteo e isquiotibiales,Reverse hyper en Smith,Hombre,Por hacer,,,1 al 80
+42,Glúteo e isquiotibiales,Reverse hyper en Smith,Mujer,Por hacer,,,1 al 80
+43,Glúteo e isquiotibiales,Abducción de cadera sentado con banda,Hombre,Por hacer,,,1 al 80
+43,Glúteo e isquiotibiales,Abducción de cadera sentado con banda,Mujer,Por hacer,,,1 al 80
+44,Glúteo e isquiotibiales,Buenos días con barra,Hombre,Por hacer,,,1 al 80
+44,Glúteo e isquiotibiales,Buenos días con barra,Mujer,Ya estaba en el banco,,,1 al 80
+45,Glúteo e isquiotibiales,Elevación de cadera en banco inclinado,Hombre,Ya estaba en el banco,,,1 al 80
+45,Glúteo e isquiotibiales,Elevación de cadera en banco inclinado,Mujer,Por hacer,,,1 al 80
+46,Glúteo e isquiotibiales,Frog pump de glúteo,Hombre,Por hacer,,,1 al 80
+46,Glúteo e isquiotibiales,Frog pump de glúteo,Mujer,Ya estaba en el banco,,,1 al 80
+47,Glúteo e isquiotibiales,Hip thrust B-stance con mancuerna,Hombre,Por hacer,,,1 al 80
+47,Glúteo e isquiotibiales,Hip thrust B-stance con mancuerna,Mujer,Ya estaba en el banco,,,1 al 80
+48,Glúteo e isquiotibiales,Hip thrust con banda,Hombre,Por hacer,,,1 al 80
+48,Glúteo e isquiotibiales,Hip thrust con banda,Mujer,Por hacer,,,1 al 80
+49,Glúteo e isquiotibiales,Hip thrust en Smith,Hombre,Por hacer,,,1 al 80
+49,Glúteo e isquiotibiales,Hip thrust en Smith,Mujer,Por hacer,,,1 al 80
+50,Glúteo e isquiotibiales,Marcha en puente de glúteo,Hombre,Por hacer,,,1 al 80
+50,Glúteo e isquiotibiales,Marcha en puente de glúteo,Mujer,Por hacer,,,1 al 80
+51,Glúteo e isquiotibiales,Peso muerto a una pierna con mancuernas,Hombre,Por hacer,,,1 al 80
+51,Glúteo e isquiotibiales,Peso muerto a una pierna con mancuernas,Mujer,Ya estaba en el banco,,,1 al 80
+52,Glúteo e isquiotibiales,Peso muerto con banda,Hombre,Ya estaba en el banco,,,1 al 80
+52,Glúteo e isquiotibiales,Peso muerto con banda,Mujer,Por hacer,,,1 al 80
+53,Glúteo e isquiotibiales,Peso muerto con barra hexagonal,Hombre,Por hacer,,,1 al 80
+53,Glúteo e isquiotibiales,Peso muerto con barra hexagonal,Mujer,Por hacer,,,1 al 80
+54,Glúteo e isquiotibiales,Peso muerto rumano B-stance con mancuerna,Hombre,Por hacer,,,1 al 80
+54,Glúteo e isquiotibiales,Peso muerto rumano B-stance con mancuerna,Mujer,Ya estaba en el banco,,,1 al 80
+55,Glúteo e isquiotibiales,Puente de glúteo a una pierna,Hombre,Ya estaba en el banco,,,1 al 80
+55,Glúteo e isquiotibiales,Puente de glúteo a una pierna,Mujer,Por hacer,,,1 al 80
+56,Glúteo e isquiotibiales,Rack pull con barra,Hombre,Ya estaba en el banco,,,1 al 80
+56,Glúteo e isquiotibiales,Rack pull con barra,Mujer,Por hacer,,,1 al 80
+57,Espalda,Encogimiento de hombros con barra detrás,Hombre,Ya estaba en el banco,,,1 al 80
+57,Espalda,Encogimiento de hombros con barra detrás,Mujer,Pasó las dos revisiones; en el PR 4,encogimiento-de-hombros-con-barra-detras-mujer,,1 al 80
+58,Espalda,Jalón al pecho agarre supino,Hombre,"Hecha, en segunda revisión",jalon-al-pecho-agarre-supino,,1 al 80
+58,Espalda,Jalón al pecho agarre supino,Mujer,Ya estaba en el banco,,,1 al 80
+59,Espalda,Remo con mancuernas sobre banco inclinado,Hombre,Ya estaba en el banco,,,1 al 80
+59,Espalda,Remo con mancuernas sobre banco inclinado,Mujer,Por hacer,,,1 al 80
+60,Espalda,Remo en polea con banco inclinado,Hombre,Pasó las dos revisiones; en el PR 4,remo-en-polea-con-banco-inclinado,,1 al 80
+60,Espalda,Remo en polea con banco inclinado,Mujer,Ya estaba en el banco,,,1 al 80
+61,Espalda,Dominadas,Hombre,Ya estaba en el banco,,,1 al 80
+61,Espalda,Dominadas,Mujer,Por hacer,,,1 al 80
+62,Espalda,Encogimiento con barra,Hombre,Ya estaba en el banco,,,1 al 80
+62,Espalda,Encogimiento con barra,Mujer,Pasó las dos revisiones; en el PR 4,encogimiento-con-barra-mujer,,1 al 80
+63,Espalda,Jalón agarre neutro en polea,Hombre,Ya estaba en el banco,,,1 al 80
+63,Espalda,Jalón agarre neutro en polea,Mujer,Por hacer,,,1 al 80
+64,Espalda,Jalón unilateral en polea,Hombre,Ya estaba en el banco,,,1 al 80
+64,Espalda,Jalón unilateral en polea,Mujer,Por hacer,,,1 al 80
+65,Espalda,Pulldown en polea,Hombre,Ya estaba en el banco,,,1 al 80
+65,Espalda,Pulldown en polea,Mujer,Por hacer,,,1 al 80
+66,Espalda,Remo barra T en máquina,Hombre,Ya estaba en el banco,,,1 al 80
+66,Espalda,Remo barra T en máquina,Mujer,Por hacer,,,1 al 80
+67,Espalda,Remo con barra,Hombre,Ya estaba en el banco,,,1 al 80
+67,Espalda,Remo con barra,Mujer,Por hacer,,,1 al 80
+68,Espalda,Remo con mancuernas,Hombre,Ya estaba en el banco,,,1 al 80
+68,Espalda,Remo con mancuernas,Mujer,Por hacer,,,1 al 80
+69,Espalda,Remo inclinado en polea,Hombre,Ya estaba en el banco,,,1 al 80
+69,Espalda,Remo inclinado en polea,Mujer,Por hacer,,,1 al 80
+70,Espalda,Remo sentado a un brazo,Hombre,Ya estaba en el banco,,,1 al 80
+70,Espalda,Remo sentado a un brazo,Mujer,Por hacer,,,1 al 80
+71,Espalda,Remo sentado en máquina,Hombre,Ya estaba en el banco,,,1 al 80
+71,Espalda,Remo sentado en máquina,Mujer,Por hacer,,,1 al 80
+72,Espalda,Dominada supina,Hombre,Por hacer,,,1 al 80
+72,Espalda,Dominada supina,Mujer,Por hacer,,,1 al 80
+73,Espalda,Dominadas asistidas,Hombre,Por hacer,,,1 al 80
+73,Espalda,Dominadas asistidas,Mujer,Ya estaba en el banco,,,1 al 80
+74,Espalda,Dominadas con lastre,Hombre,Ya estaba en el banco,,,1 al 80
+74,Espalda,Dominadas con lastre,Mujer,Por hacer,,,1 al 80
+75,Espalda,Jalón al pecho en máquina supino,Hombre,Ya estaba en el banco,,,1 al 80
+75,Espalda,Jalón al pecho en máquina supino,Mujer,Por hacer,,,1 al 80
+76,Espalda,Jalón con banda,Hombre,Ya estaba en el banco,,,1 al 80
+76,Espalda,Jalón con banda,Mujer,Por hacer,,,1 al 80
+77,Espalda,Jalón lateral en polea con cuerda,Hombre,Por hacer,,,1 al 80
+77,Espalda,Jalón lateral en polea con cuerda,Mujer,Ya estaba en el banco,,,1 al 80
+78,Espalda,Pull over con barra,Hombre,Por hacer,,,1 al 80
+78,Espalda,Pull over con barra,Mujer,Por hacer,,El archivo que hay muestra a la otra persona,1 al 80
+79,Espalda,Pullover con mancuerna,Hombre,Ya estaba en el banco,,,1 al 80
+79,Espalda,Pullover con mancuerna,Mujer,Por hacer,,,1 al 80
+80,Espalda,Pullover con mancuerna brazo recto,Hombre,Por hacer,,,1 al 80
+80,Espalda,Pullover con mancuerna brazo recto,Mujer,Ya estaba en el banco,,,1 al 80
+81,Espalda,Remo con banda sentado,Hombre,Ya estaba en el banco,,,81 al 145
+81,Espalda,Remo con banda sentado,Mujer,Por hacer,,,81 al 145
+82,Espalda,Remo con pecho apoyado en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+82,Espalda,Remo con pecho apoyado en máquina,Mujer,Por hacer,,,81 al 145
+83,Espalda,Remo en máquina agarre supino,Hombre,Ya estaba en el banco,,,81 al 145
+83,Espalda,Remo en máquina agarre supino,Mujer,Por hacer,,,81 al 145
+84,Espalda,Remo Meadows en landmine,Hombre,Ya estaba en el banco,,,81 al 145
+84,Espalda,Remo Meadows en landmine,Mujer,Por hacer,,,81 al 145
+85,Espalda,Remo seal con mancuernas,Hombre,Ya estaba en el banco,,,81 al 145
+85,Espalda,Remo seal con mancuernas,Mujer,Por hacer,,,81 al 145
+86,Espalda,Superman,Hombre,Ya estaba en el banco,,,81 al 145
+86,Espalda,Superman,Mujer,Por hacer,,,81 al 145
+87,Espalda,Remo en polea sentado,Hombre,Pasó las dos revisiones; en el PR 7,remo-en-polea-sentado,,81 al 145
+87,Espalda,Remo en polea sentado,Mujer,Pasó las dos revisiones; en el PR 6,remo-en-polea-sentado-mujer,,81 al 145
+88,Espalda,Jalón al pecho agarre cerrado,Hombre,"Ya estaba, se corrige",jalon-al-pecho-agarre-cerrado,Las manos se soltaban de la barra,1 al 80
+88,Espalda,Jalón al pecho agarre cerrado,Mujer,Pasó las dos revisiones; en el PR 6,jalon-al-pecho-agarre-cerrado-mujer,,81 al 145
+89,Pecho,Apertura de pecho declinado con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+89,Pecho,Apertura de pecho declinado con mancuerna,Mujer,Por hacer,,,81 al 145
+90,Pecho,Press de pecho en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+90,Pecho,Press de pecho en máquina,Mujer,Por hacer,,,81 al 145
+91,Pecho,Press de pecho inclinado en máquina,Hombre,Por hacer,,,81 al 145
+91,Pecho,Press de pecho inclinado en máquina,Mujer,Ya estaba en el banco,,,81 al 145
+92,Pecho,Apertura en poleas al medio,Hombre,Rehecho con torres y cables rectos; en el PR 16,apertura-en-poleas-al-medio,,81 al 145
+92,Pecho,Apertura en poleas al medio,Mujer,Pasó las dos revisiones; en el PR 9,apertura-en-poleas-al-medio-mujer,,81 al 145
+93,Pecho,Aperturas con mancuerna en banco,Hombre,Ya estaba en el banco,,,81 al 145
+93,Pecho,Aperturas con mancuerna en banco,Mujer,Por hacer,,,81 al 145
+94,Pecho,Crossover de pecho en polea alta,Hombre,Pasó las dos revisiones; en el PR 9,crossover-de-pecho-en-polea-alta,,81 al 145
+94,Pecho,Crossover de pecho en polea alta,Mujer,Por hacer,,,81 al 145
+95,Pecho,Crossover en polea de pie,Hombre,Ya estaba en el banco,,,81 al 145
+95,Pecho,Crossover en polea de pie,Mujer,Por hacer,,,81 al 145
+96,Pecho,Fondos de pecho en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+96,Pecho,Fondos de pecho en máquina,Mujer,Por hacer,,,81 al 145
+97,Pecho,Fondos en paralelas,Hombre,Rehecha; pasó las dos revisiones; en el PR 20,fondos-pecho,,81 al 145
+97,Pecho,Fondos en paralelas,Mujer,Pasó las dos revisiones; en el PR 9,fondos-pecho-mujer,,81 al 145
+98,Pecho,Press de banca con barra,Hombre,Ya estaba en el banco,,,81 al 145
+98,Pecho,Press de banca con barra,Mujer,Por hacer,,,81 al 145
+99,Pecho,Press de banca inclinado con barra,Hombre,Pasó las dos revisiones; en el PR 7,press-de-banca-inclinado-con-barra,,81 al 145
+99,Pecho,Press de banca inclinado con barra,Mujer,Pasó las dos revisiones; en el PR 11,press-de-banca-inclinado-con-barra-mujer,,81 al 145
+100,Pecho,Press de banca con mancuernas,Hombre,Por hacer,,,81 al 145
+100,Pecho,Press de banca con mancuernas,Mujer,Ya estaba en el banco,,,81 al 145
+101,Pecho,Press de banca plano en Smith,Hombre,Rehecho con el pecho en rojo; en el PR 13,press-de-banca-plano-en-smith,,81 al 145
+101,Pecho,Press de banca plano en Smith,Mujer,Por hacer,,,81 al 145
+102,Pecho,"Press inclinado con mancuerna, agarre cerrado",Hombre,Ya estaba en el banco,,,81 al 145
+102,Pecho,"Press inclinado con mancuerna, agarre cerrado",Mujer,Por hacer,,,81 al 145
+103,Pecho,Flexiones de pecho cerradas,Hombre,Ya estaba en el banco,,,81 al 145
+103,Pecho,Flexiones de pecho cerradas,Mujer,Por hacer,,,81 al 145
+104,Pecho,Fondos de pecho con lastre,Hombre,Rehecho con la cabeza completa; en el PR 16,fondos-de-pecho-con-lastre,,81 al 145
+104,Pecho,Fondos de pecho con lastre,Mujer,Pasó las dos revisiones; aprobada (PR 15),fondos-de-pecho-con-lastre-mujer,,81 al 145
+105,Pecho,Press de banca declinado con barra,Hombre,Por hacer,,,81 al 145
+105,Pecho,Press de banca declinado con barra,Mujer,Por hacer,,,81 al 145
+106,Pecho,Press de banca declinado con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+106,Pecho,Press de banca declinado con mancuerna,Mujer,Por hacer,,,81 al 145
+107,Pecho,Press de banca inclinado en Smith,Hombre,Rehecho con el pecho en rojo; en el PR 13,press-de-banca-inclinado-en-smith,,81 al 145
+107,Pecho,Press de banca inclinado en Smith,Mujer,Pasó las dos revisiones; en el PR 11,press-de-banca-inclinado-en-smith-mujer,,81 al 145
+108,Pecho,Press de pecho con banda,Hombre,Ya estaba en el banco,,,81 al 145
+108,Pecho,Press de pecho con banda,Mujer,Por hacer,,,81 al 145
+109,Pecho,Press de pecho declinado en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+109,Pecho,Press de pecho declinado en máquina,Mujer,Por hacer,,,81 al 145
+110,Pecho,Press de pecho hammer en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+110,Pecho,Press de pecho hammer en máquina,Mujer,Por hacer,,,81 al 145
+111,Pecho,Press de pecho interno en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+111,Pecho,Press de pecho interno en máquina,Mujer,Por hacer,,,81 al 145
+112,Pecho,Aperturas en polea de pie,Hombre,Ya estaba en el banco,,,81 al 145
+112,Pecho,Aperturas en polea de pie,Mujer,Por hacer,,,81 al 145
+113,Hombro,Remo al mentón con barra,Hombre,Ya estaba en el banco,,,81 al 145
+113,Hombro,Remo al mentón con barra,Mujer,Por hacer,,,81 al 145
+114,Hombro,Elevación frontal con barra,Hombre,Ya estaba en el banco,,,81 al 145
+114,Hombro,Elevación frontal con barra,Mujer,Pasó las dos revisiones; en el PR 9,elevacion-frontal-con-barra-mujer,,81 al 145
+115,Hombro,Elevación frontal con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+115,Hombro,Elevación frontal con mancuerna,Mujer,Pasó las dos revisiones; en el PR 9,elevacion-frontal-con-mancuerna-mujer,,81 al 145
+116,Hombro,Elevación posterior con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+116,Hombro,Elevación posterior con mancuerna,Mujer,Por hacer,,,81 al 145
+117,Hombro,Press Arnold con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+117,Hombro,Press Arnold con mancuerna,Mujer,Por hacer,,,81 al 145
+118,Hombro,Press de hombro con mancuerna,Hombre,Pasó las dos revisiones; en el PR 6,press-de-hombro-con-mancuerna,,81 al 145
+118,Hombro,Press de hombro con mancuerna,Mujer,Ya estaba en el banco,,,81 al 145
+119,Hombro,Press de hombro en máquina,Hombre,Pasó las dos revisiones; en el PR 6,press-de-hombro-en-maquina,,81 al 145
+119,Hombro,Press de hombro en máquina,Mujer,Ya estaba en el banco,,,81 al 145
+120,Hombro,Press militar en Smith,Hombre,Ya estaba en el banco,,,81 al 145
+120,Hombro,Press militar en Smith,Mujer,Pasó las dos revisiones; en el PR 9,press-militar-en-smith-mujer,,81 al 145
+121,Hombro,Remo al mentón con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+121,Hombro,Remo al mentón con mancuerna,Mujer,Por hacer,,,81 al 145
+122,Hombro,Remo en polea para deltoides,Hombre,Ya estaba en el banco,,,81 al 145
+122,Hombro,Remo en polea para deltoides,Mujer,Pasó las dos revisiones; en el PR 13,remo-polea-para-deltoides-mujer,,81 al 145
+123,Hombro,Elevación frontal con banda,Hombre,Ya estaba en el banco,,,81 al 145
+123,Hombro,Elevación frontal con banda,Mujer,Pasó las dos revisiones; en el PR 9,elevacion-frontal-con-banda-mujer,,81 al 145
+124,Hombro,Elevación lateral cruzada en polea,Hombre,Rehecha; aprobada; en el PR 18,elevacion-lateral-cruzada-en-polea,,81 al 145
+124,Hombro,Elevación lateral cruzada en polea,Mujer,Pasó las dos revisiones; en el PR 7,elevacion-lateral-cruzada-en-polea-mujer,,81 al 145
+125,Hombro,Face pull con banda,Hombre,Ya estaba en el banco,,,81 al 145
+125,Hombro,Face pull con banda,Mujer,Por hacer,,,81 al 145
+126,Hombro,Press de hombro con banda,Hombre,Pasó las dos revisiones; en el PR 7,press-de-hombro-con-banda,,81 al 145
+126,Hombro,Press de hombro con banda,Mujer,Pasó las dos revisiones; en el PR 8,press-de-hombro-con-banda-mujer,,81 al 145
+127,Hombro,Press de hombro en polea,Hombre,Pasó las dos revisiones; en el PR 8,press-de-hombro-en-polea,,81 al 145
+127,Hombro,Press de hombro en polea,Mujer,Pasó las dos revisiones; en el PR 8,press-de-hombro-en-polea-mujer,,81 al 145
+128,Hombro,Press de hombro sentado con mancuernas,Hombre,Pasó las dos revisiones; en el PR 6,press-de-hombro-sentado-con-mancuernas,,81 al 145
+128,Hombro,Press de hombro sentado con mancuernas,Mujer,Pasó las dos revisiones; en el PR 6,press-de-hombro-sentado-con-mancuernas-mujer,,81 al 145
+129,Hombro,Press landmine a un brazo,Hombre,Por hacer,,,81 al 145
+129,Hombro,Press landmine a un brazo,Mujer,Por hacer,,,81 al 145
+130,Hombro,Pull apart con banda,Hombre,Ya estaba en el banco,,,81 al 145
+130,Hombro,Pull apart con banda,Mujer,Por hacer,,,81 al 145
+131,Hombro,Remo al mentón con banda,Hombre,Ya estaba en el banco,,,81 al 145
+131,Hombro,Remo al mentón con banda,Mujer,Por hacer,,,81 al 145
+132,Hombro,"Rotación externa con mancuerna, de lado",Hombre,Por hacer,,,81 al 145
+132,Hombro,"Rotación externa con mancuerna, de lado",Mujer,Por hacer,,,81 al 145
+133,Bíceps y antebrazo,Curl de bíceps con mancuerna,Hombre,Pasó las dos revisiones; en el PR 4,curl-biceps-con-mancuerna,,1 al 80
+133,Bíceps y antebrazo,Curl de bíceps con mancuerna,Mujer,Pasó las dos revisiones; en el PR 7,curl-biceps-con-mancuerna-mujer,,81 al 145
+134,Bíceps y antebrazo,Curl de bíceps alternado con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+134,Bíceps y antebrazo,Curl de bíceps alternado con mancuerna,Mujer,Pasó las dos revisiones; en el PR 4,curl-biceps-alternado-con-mancuerna-mujer,,1 al 80
+135,Bíceps y antebrazo,Curl de bíceps con mancuerna en banco inclinado,Hombre,Ya estaba en el banco,,,81 al 145
+135,Bíceps y antebrazo,Curl de bíceps con mancuerna en banco inclinado,Mujer,Pasó las dos revisiones; en el PR 7,curl-biceps-con-mancuerna-en-banco-inclinado-mujer,,81 al 145
+136,Bíceps y antebrazo,Curl de bíceps en polea agarre cerrado,Hombre,Pasó las dos revisiones; en el PR 8,curl-biceps-en-polea-agarre-cerrado,,81 al 145
+136,Bíceps y antebrazo,Curl de bíceps en polea agarre cerrado,Mujer,Por hacer,,,81 al 145
+137,Bíceps y antebrazo,Curl concentrado con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+137,Bíceps y antebrazo,Curl concentrado con mancuerna,Mujer,Por hacer,,,81 al 145
+138,Bíceps y antebrazo,Curl martillo con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+138,Bíceps y antebrazo,Curl martillo con mancuerna,Mujer,Pasó las dos revisiones; en el PR 11,curl-martillo-con-mancuerna-mujer,,81 al 145
+139,Bíceps y antebrazo,Curl martillo en polea con cuerda,Hombre,Aprobada por integración en el PR 22,curl-martillo-en-polea-con-cuerda,,81 al 145
+139,Bíceps y antebrazo,Curl martillo en polea con cuerda,Mujer,Rehecha con máquina; pasó las dos revisiones; en el PR 20,curl-martillo-en-polea-con-cuerda-mujer,,81 al 145
+140,Bíceps y antebrazo,Curl predicador con barra,Hombre,Aprobada por integración en el PR 12,curl-predicador-con-barra,,81 al 145
+140,Bíceps y antebrazo,Curl predicador con barra,Mujer,Por hacer,,,81 al 145
+141,Bíceps y antebrazo,Curl predicador con barra EZ,Hombre,Aprobada por integración en el PR 12,curl-predicador-con-barra-ez,,81 al 145
+141,Bíceps y antebrazo,Curl predicador con barra EZ,Mujer,Ya estaba en el banco,,,81 al 145
+142,Bíceps y antebrazo,Curl araña con mancuerna,Hombre,Ya estaba en el banco,,,81 al 145
+142,Bíceps y antebrazo,Curl araña con mancuerna,Mujer,Por hacer,,,81 al 145
+143,Bíceps y antebrazo,Curl bayesian en polea,Hombre,Rehecha; aprobada; en el PR 18,curl-bayesian-en-polea,,81 al 145
+143,Bíceps y antebrazo,Curl bayesian en polea,Mujer,Por hacer,,,81 al 145
+144,Bíceps y antebrazo,Curl de bíceps acostado en polea,Hombre,No pasó la revisión (banco arreglado; la polea va pegada a las manos): rehacer con Codex,,,81 al 145
+144,Bíceps y antebrazo,Curl de bíceps acostado en polea,Mujer,Por hacer,,,81 al 145
+145,Bíceps y antebrazo,Curl de bíceps alternado en máquina,Hombre,Ya estaba en el banco,,,81 al 145
+145,Bíceps y antebrazo,Curl de bíceps alternado en máquina,Mujer,Por hacer,,,81 al 145
+146,Bíceps y antebrazo,Curl de bíceps con banda,Hombre,Por hacer,,,146 al 211
+146,Bíceps y antebrazo,Curl de bíceps con banda,Mujer,Por hacer,,,146 al 211
+147,Bíceps y antebrazo,Curl de muñeca inverso con barra,Hombre,Ya estaba en el banco,,,146 al 211
+147,Bíceps y antebrazo,Curl de muñeca inverso con barra,Mujer,Por hacer,,,146 al 211
+148,Bíceps y antebrazo,Curl inverso de bíceps con barra,Hombre,Ya estaba en el banco,,,146 al 211
+148,Bíceps y antebrazo,Curl inverso de bíceps con barra,Mujer,Por hacer,,,146 al 211
+149,Bíceps y antebrazo,Curl martillo cruzado,Hombre,Por hacer,,,146 al 211
+149,Bíceps y antebrazo,Curl martillo cruzado,Mujer,Por hacer,,,146 al 211
+150,Bíceps y antebrazo,Curl de muñeca con barra,Hombre,Ya estaba en el banco,,,146 al 211
+150,Bíceps y antebrazo,Curl de muñeca con barra,Mujer,Por hacer,,,146 al 211
+151,Tríceps,Extensión de tríceps a un brazo con mancuerna,Hombre,Ya estaba en el banco,,,146 al 211
+151,Tríceps,Extensión de tríceps a un brazo con mancuerna,Mujer,Por hacer,,,146 al 211
+152,Tríceps,Extensión de tríceps en polea agarre inverso,Hombre,Ya estaba en el banco,,,146 al 211
+152,Tríceps,Extensión de tríceps en polea agarre inverso,Mujer,Por hacer,,,146 al 211
+153,Tríceps,Extensión de tríceps sobre cabeza en polea con cuerda,Hombre,Ya estaba en el banco,,,146 al 211
+153,Tríceps,Extensión de tríceps sobre cabeza en polea con cuerda,Mujer,Por hacer,,,146 al 211
+154,Tríceps,Extensión de tríceps unilateral en polea alta,Hombre,Ya estaba en el banco,,,146 al 211
+154,Tríceps,Extensión de tríceps unilateral en polea alta,Mujer,Por hacer,,,146 al 211
+155,Tríceps,Fondos de tríceps en máquina,Hombre,Ya estaba en el banco,,,146 al 211
+155,Tríceps,Fondos de tríceps en máquina,Mujer,Por hacer,,,146 al 211
+156,Tríceps,Fondos en banco,Hombre,Ya estaba en el banco,,,146 al 211
+156,Tríceps,Fondos en banco,Mujer,Por hacer,,,146 al 211
+157,Tríceps,JM press con barra EZ,Hombre,Por hacer,,,146 al 211
+157,Tríceps,JM press con barra EZ,Mujer,Por hacer,,El archivo que hay muestra a la otra persona,146 al 211
+158,Tríceps,JM press en Smith,Hombre,Ya estaba en el banco,,,146 al 211
+158,Tríceps,JM press en Smith,Mujer,Por hacer,,,146 al 211
+159,Tríceps,Patada de tríceps con mancuerna,Hombre,Ya estaba en el banco,,,146 al 211
+159,Tríceps,Patada de tríceps con mancuerna,Mujer,Por hacer,,,146 al 211
+160,Tríceps,Press francés con barra,Hombre,Ya estaba en el banco,,,146 al 211
+160,Tríceps,Press francés con barra,Mujer,Por hacer,,,146 al 211
+161,Tríceps,Extensión de tríceps con banda,Hombre,Por hacer,,,146 al 211
+161,Tríceps,Extensión de tríceps con banda,Mujer,Por hacer,,,146 al 211
+162,Tríceps,Tríceps con mancuerna en banco declinado,Hombre,Ya estaba en el banco,,,146 al 211
+162,Tríceps,Tríceps con mancuerna en banco declinado,Mujer,Por hacer,,,146 al 211
+163,Tríceps,Hammer press acostado con mancuerna,Hombre,Por hacer,,,146 al 211
+163,Tríceps,Hammer press acostado con mancuerna,Mujer,Ya estaba en el banco,,,146 al 211
+164,Tríceps,Press francés con barra EZ,Hombre,Por hacer,,,146 al 211
+164,Tríceps,Press francés con barra EZ,Mujer,Por hacer,,,146 al 211
+165,Tríceps,Press de banca con barra cerrado,Hombre,Ya estaba en el banco,,,146 al 211
+165,Tríceps,Press de banca con barra cerrado,Mujer,Por hacer,,,146 al 211
+166,Abdomen,Abdominales con rueda arrodillado,Hombre,Por hacer,,,146 al 211
+166,Abdomen,Abdominales con rueda arrodillado,Mujer,Ya estaba en el banco,,,146 al 211
+167,Abdomen,Crunch abdominal en máquina,Hombre,Ya estaba en el banco,,,146 al 211
+167,Abdomen,Crunch abdominal en máquina,Mujer,Por hacer,,,146 al 211
+168,Abdomen,Crunch codo a rodilla,Hombre,Ya estaba en el banco,,,146 al 211
+168,Abdomen,Crunch codo a rodilla,Mujer,Por hacer,,,146 al 211
+169,Abdomen,Crunch oblicuo acostado,Hombre,Ya estaba en el banco,,,146 al 211
+169,Abdomen,Crunch oblicuo acostado,Mujer,Por hacer,,,146 al 211
+170,Abdomen,Elevación de piernas en silla de capitán,Hombre,Ya estaba en el banco,,,146 al 211
+170,Abdomen,Elevación de piernas en silla de capitán,Mujer,Por hacer,,,146 al 211
+171,Abdomen,Giro ruso abdominal,Hombre,Ya estaba en el banco,,,146 al 211
+171,Abdomen,Giro ruso abdominal,Mujer,Por hacer,,,146 al 211
+172,Abdomen,Abdominales en banco declinado,Hombre,Ya estaba en el banco,,,146 al 211
+172,Abdomen,Abdominales en banco declinado,Mujer,Por hacer,,,146 al 211
+173,Abdomen,Bird dog,Hombre,Ya estaba en el banco,,,146 al 211
+173,Abdomen,Bird dog,Mujer,Por hacer,,,146 al 211
+174,Abdomen,Flexión lateral de torso en banco 45,Hombre,Ya estaba en el banco,,,146 al 211
+174,Abdomen,Flexión lateral de torso en banco 45,Mujer,Por hacer,,,146 al 211
+175,Abdomen,Pallof press en polea,Hombre,Ya estaba en el banco,,,146 al 211
+175,Abdomen,Pallof press en polea,Mujer,Por hacer,,,146 al 211
+176,Abdomen,Plancha con toque de hombro,Hombre,Por hacer,,,146 al 211
+176,Abdomen,Plancha con toque de hombro,Mujer,Por hacer,,,146 al 211
+177,Abdomen,Bicicleta abdominal,Hombre,Por hacer,,,146 al 211
+177,Abdomen,Bicicleta abdominal,Mujer,Por hacer,,,146 al 211
+178,Abdomen,Elevación cadera acostado flexionado,Hombre,Ya estaba en el banco,,,146 al 211
+178,Abdomen,Elevación cadera acostado flexionado,Mujer,Por hacer,,,146 al 211
+179,Abdomen,Hollow (abdomen sostenido en el piso),Hombre,Por hacer,,,146 al 211
+179,Abdomen,Hollow (abdomen sostenido en el piso),Mujer,Por hacer,,,146 al 211
+180,TRX y vacuum,Crunch oblicuo en TRX,Hombre,Por hacer,,,146 al 211
+180,TRX y vacuum,Crunch oblicuo en TRX,Mujer,Por hacer,,,146 al 211
+181,TRX y vacuum,Pica en TRX,Hombre,Por hacer,,,146 al 211
+181,TRX y vacuum,Pica en TRX,Mujer,Por hacer,,,146 al 211
+182,TRX y vacuum,Press a un brazo en TRX,Hombre,Por hacer,,,146 al 211
+182,TRX y vacuum,Press a un brazo en TRX,Mujer,Por hacer,,,146 al 211
+183,TRX y vacuum,Rodillas al pecho en TRX,Hombre,Por hacer,,,146 al 211
+183,TRX y vacuum,Rodillas al pecho en TRX,Mujer,Por hacer,,,146 al 211
+184,TRX y vacuum,Sentadilla a una pierna en TRX,Hombre,Por hacer,,,146 al 211
+184,TRX y vacuum,Sentadilla a una pierna en TRX,Mujer,Por hacer,,,146 al 211
+185,TRX y vacuum,Zancada con pie suspendido en TRX,Hombre,Pasó las dos revisiones; en el PR 5,,,146 al 211
+185,TRX y vacuum,Zancada con pie suspendido en TRX,Mujer,Pasó las dos revisiones; en el PR 5,,,146 al 211
+186,TRX y vacuum,"Hipopresivo de pie, postura básica",Hombre,Por hacer,,,146 al 211
+186,TRX y vacuum,"Hipopresivo de pie, postura básica",Mujer,Por hacer,,,146 al 211
+187,TRX y vacuum,Vacuum acostado boca arriba,Hombre,Por hacer,,,146 al 211
+187,TRX y vacuum,Vacuum acostado boca arriba,Mujer,Por hacer,,,146 al 211
+188,TRX y vacuum,Vacuum de pie,Hombre,Pasó las dos revisiones; en el PR 5,,,146 al 211
+188,TRX y vacuum,Vacuum de pie,Mujer,Pasó las dos revisiones; en el PR 5,,,146 al 211
+189,TRX y vacuum,Vacuum en cuadrupedia,Hombre,Pasó las dos revisiones; en el PR 5,,,146 al 211
+189,TRX y vacuum,Vacuum en cuadrupedia,Mujer,Pasó las dos revisiones; en el PR 5,,,146 al 211
+190,TRX y vacuum,Vacuum sentado,Hombre,Por hacer,,,146 al 211
+190,TRX y vacuum,Vacuum sentado,Mujer,Por hacer,,,146 al 211
+191,Movilidad,Estiramiento dinámico de isquiotibiales,Hombre,Ya estaba en el banco,,,146 al 211
+191,Movilidad,Estiramiento dinámico de isquiotibiales,Mujer,Por hacer,,,146 al 211
+192,Movilidad,90/90 de cadera,Hombre,Por hacer,,,146 al 211
+192,Movilidad,90/90 de cadera,Mujer,Por hacer,,,146 al 211
+193,Movilidad,Brazos en W boca abajo,Hombre,Ya estaba en el banco,,,146 al 211
+193,Movilidad,Brazos en W boca abajo,Mujer,Por hacer,,,146 al 211
+194,Movilidad,Colgado de la barra,Hombre,Pasó las dos revisiones; en el PR 5,,,146 al 211
+194,Movilidad,Colgado de la barra,Mujer,Pasó las dos revisiones; en el PR 5,,,146 al 211
+195,Movilidad,Cuádriceps de pie,Hombre,Por hacer,,,146 al 211
+195,Movilidad,Cuádriceps de pie,Mujer,Por hacer,,,146 al 211
+196,Movilidad,Deslizamiento de manos en la pared,Hombre,Ya estaba en el banco,,,146 al 211
+196,Movilidad,Deslizamiento de manos en la pared,Mujer,Por hacer,,,146 al 211
+197,Movilidad,Estiramiento de dorsal,Hombre,Por hacer,,,146 al 211
+197,Movilidad,Estiramiento de dorsal,Mujer,Por hacer,,,146 al 211
+198,Movilidad,Estiramiento de glúteo en figura 4,Hombre,Por hacer,,,146 al 211
+198,Movilidad,Estiramiento de glúteo en figura 4,Mujer,Por hacer,,,146 al 211
+199,Movilidad,Estiramiento de pecho en la puerta,Hombre,Por hacer,,,146 al 211
+199,Movilidad,Estiramiento de pecho en la puerta,Mujer,Por hacer,,,146 al 211
+200,Movilidad,Extensión de espalda alta en rodillo,Hombre,Por hacer,,,146 al 211
+200,Movilidad,Extensión de espalda alta en rodillo,Mujer,Por hacer,,,146 al 211
+201,Movilidad,"Flexor de cadera, media rodilla en el piso",Hombre,Por hacer,,,146 al 211
+201,Movilidad,"Flexor de cadera, media rodilla en el piso",Mujer,Por hacer,,,146 al 211
+202,Movilidad,Gato y vaca,Hombre,Pasó las dos revisiones; en el PR 5,,,146 al 211
+202,Movilidad,Gato y vaca,Mujer,Pasó las dos revisiones; en el PR 5,,,146 al 211
+203,Movilidad,Hilo en la aguja,Hombre,Por hacer,,,146 al 211
+203,Movilidad,Hilo en la aguja,Mujer,Por hacer,,,146 al 211
+204,Movilidad,Isquiotibial acostado con banda,Hombre,Por hacer,,,146 al 211
+204,Movilidad,Isquiotibial acostado con banda,Mujer,Por hacer,,,146 al 211
+205,Movilidad,Libro abierto,Hombre,Por hacer,,,146 al 211
+205,Movilidad,Libro abierto,Mujer,Por hacer,,,146 al 211
+206,Movilidad,Movilidad de muñeca en cuadrupedia,Hombre,Por hacer,,,146 al 211
+206,Movilidad,Movilidad de muñeca en cuadrupedia,Mujer,Por hacer,,,146 al 211
+207,Movilidad,Pantorrilla en la pared,Hombre,Por hacer,,,146 al 211
+207,Movilidad,Pantorrilla en la pared,Mujer,Por hacer,,,146 al 211
+208,Movilidad,Pase de hombros con banda o palo,Hombre,Por hacer,,,146 al 211
+208,Movilidad,Pase de hombros con banda o palo,Mujer,Por hacer,,,146 al 211
+209,Movilidad,Postura del niño,Hombre,Por hacer,,,146 al 211
+209,Movilidad,Postura del niño,Mujer,Por hacer,,,146 al 211
+210,Movilidad,Rana para aductores,Hombre,Por hacer,,,146 al 211
+210,Movilidad,Rana para aductores,Mujer,Por hacer,,,146 al 211
+211,Movilidad,Sentadilla profunda sostenida,Hombre,Por hacer,,,146 al 211
+211,Movilidad,Sentadilla profunda sostenida,Mujer,Por hacer,,,146 al 211

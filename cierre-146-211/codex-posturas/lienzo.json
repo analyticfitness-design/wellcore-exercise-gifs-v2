@@ -1,0 +1,244 @@
+{
+ "170-mujer/pose1": {
+  "origen": "l3/elevacion-de-piernas-captain-chair.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "170-mujer/pose2": {
+  "origen": "l3/elevacion-de-piernas-captain-chair.webp",
+  "cuadro": 9,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "170-mujer/pose3": {
+  "origen": "l3/elevacion-de-piernas-captain-chair.webp",
+  "cuadro": 19,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "170-mujer/pose4": {
+  "origen": "l3/elevacion-de-piernas-captain-chair.webp",
+  "cuadro": 28,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "170-mujer/pose5": {
+  "origen": "l3/elevacion-de-piernas-captain-chair.webp",
+  "cuadro": 38,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "155-mujer/pose1": {
+  "origen": "g/fondos-de-triceps-en-maquina.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   960,
+   960
+  ],
+  "escala": 1.0666666666666667,
+  "x": 0,
+  "y": 256
+ },
+ "155-mujer/pose2": {
+  "origen": "g/fondos-de-triceps-en-maquina.webp",
+  "cuadro": 4,
+  "tamano_origen": [
+   960,
+   960
+  ],
+  "escala": 1.0666666666666667,
+  "x": 0,
+  "y": 256
+ },
+ "155-mujer/pose3": {
+  "origen": "g/fondos-de-triceps-en-maquina.webp",
+  "cuadro": 8,
+  "tamano_origen": [
+   960,
+   960
+  ],
+  "escala": 1.0666666666666667,
+  "x": 0,
+  "y": 256
+ },
+ "155-mujer/pose4": {
+  "origen": "g/fondos-de-triceps-en-maquina.webp",
+  "cuadro": 12,
+  "tamano_origen": [
+   960,
+   960
+  ],
+  "escala": 1.0666666666666667,
+  "x": 0,
+  "y": 256
+ },
+ "155-mujer/pose5": {
+  "origen": "g/fondos-de-triceps-en-maquina.webp",
+  "cuadro": 16,
+  "tamano_origen": [
+   960,
+   960
+  ],
+  "escala": 1.0666666666666667,
+  "x": 0,
+  "y": 256
+ },
+ "171-hombre/pose1": {
+  "origen": "t5/giro-ruso-abdominal.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-hombre/pose2": {
+  "origen": "t5/giro-ruso-abdominal.webp",
+  "cuadro": 14,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-hombre/pose3": {
+  "origen": "t5/giro-ruso-abdominal.webp",
+  "cuadro": 28,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-hombre/pose4": {
+  "origen": "t5/giro-ruso-abdominal.webp",
+  "cuadro": 42,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-hombre/pose5": {
+  "origen": "t5/giro-ruso-abdominal.webp",
+  "cuadro": 54,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-mujer/pose1": {
+  "origen": "pasan2/giro-ruso-abdominal-mujer.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-mujer/pose2": {
+  "origen": "pasan2/giro-ruso-abdominal-mujer.webp",
+  "cuadro": 14,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-mujer/pose3": {
+  "origen": "pasan2/giro-ruso-abdominal-mujer.webp",
+  "cuadro": 28,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-mujer/pose4": {
+  "origen": "pasan2/giro-ruso-abdominal-mujer.webp",
+  "cuadro": 42,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "171-mujer/pose5": {
+  "origen": "pasan2/giro-ruso-abdominal-mujer.webp",
+  "cuadro": 54,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "203-hombre/pose1": {
+  "origen": "g/bird-dog.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "203-mujer/pose1": {
+  "origen": "l2/bird-dog-mujer.webp",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ }
+}

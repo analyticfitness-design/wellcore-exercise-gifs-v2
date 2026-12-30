@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({deviceScaleFactor:1});await p.goto('file://'+__dirname+'/trx.html');for(const i of['ancla','hebilla'])await p.locator('#'+i).screenshot({path:i+'.png',omitBackground:true});await b.close()})()
