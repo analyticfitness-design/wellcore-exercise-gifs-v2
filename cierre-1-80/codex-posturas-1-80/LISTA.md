@@ -4,7 +4,7 @@ Imágenes base: cada carpeta, pose1-base.png a pose5-base.png (1024×1536, fondo
 
 ## Reglas de las cinco posturas (coordinador, 30-dic)
 - Primero, por ejercicio, `equipo-base.png`: el equipo solo, sin persona y sin lo que se mueve, en el mismo lienzo (lo dibuja Codex a partir de pose1-base; la última columna dice qué lleva). Las cinco posturas se hacen sobre ese equipo, sin redibujarlo ni cambiar el tamaño de los discos: solo cambia la persona y lo que mueve.
-- Coleta igual en las cinco (Silvia). Reloj siempre en la muñeca izquierda. Sin logos. Fondo verde #00FF00.
+- Coleta igual en las cinco (Silvia). Reloj (Silvia) siempre en la muñeca izquierda; Dann va sin reloj. Sin logos. Fondo verde #00FF00.
 - Identidad: Silvia, en silvia/. Dann (solo 078-hombre), en dann/ (camiseta y pantaloneta negras, tenis negros).
 
 | carpeta | archivo que falta | imágenes base de | nota | equipo-base (equipo solo) |

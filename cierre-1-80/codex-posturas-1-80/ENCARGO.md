@@ -13,9 +13,9 @@ Codex solo dibuja posturas; quien anima las recorta, las pasa a 24 cuadros por s
 4. Salida: `<carpeta>/salida/pose1.png` a `pose5.png` (1024×1536). Máximo dos intentos por imagen.
 
 ## Prompt base
-> Edit the first image. Replace the person with the one shown in the reference images, keeping EXACTLY the same pose, joint positions, camera angle, framing and equipment in the same place and size. Hands grip at exactly the same points. Do not redraw or resize the equipment or plates between poses; only the person and what the person moves changes. Same satin 3D-render finish and soft studio light as the references; athletic and muscular with visible definition. Remove all red muscle highlighting. Flat solid #00FF00 background, no floor, shadow, text or logo. Anatomically correct hands and feet. Black wristwatch always on the LEFT wrist. Output 1024x1536 PNG.
-- Silvia: long black high ponytail (identical in all five poses), black cross-back sports top, tight black short shorts, black ankle socks, white and grey sneakers, small ankle tattoo.
-- Dann: short dark hair, trimmed beard, black tank top, black shorts, black sneakers.
+> Edit the first image. Replace the person with the one shown in the reference images, keeping EXACTLY the same pose, joint positions, camera angle, framing and equipment in the same place and size. Hands grip at exactly the same points. Do not redraw or resize the equipment or plates between poses; only the person and what the person moves changes. Same satin 3D-render finish and soft studio light as the references; athletic and muscular with visible definition. Remove all red muscle highlighting. Flat solid #00FF00 background, no floor, shadow, text or logo. Anatomically correct hands and feet. Output 1024x1536 PNG.
+- Silvia: long black high ponytail (identical in all five poses), black cross-back sports top, tight black short shorts, black ankle socks, white and grey sneakers, small ankle tattoo, black wristwatch on the LEFT wrist.
+- Dann: short dark hair, trimmed beard, black tank top, black shorts, black sneakers, no wristwatch.
 
 ## Criterios
 El mismo personaje en las cinco; el equipo coincide al superponer; manos y pies bien formados; sin rojo, texto ni sombra.
