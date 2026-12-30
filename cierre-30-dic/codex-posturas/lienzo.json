@@ -1,0 +1,167 @@
+{
+ "101-mujer/pose1": {
+  "origen": "press-de-banca-plano-en-smith",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "101-mujer/pose2": {
+  "origen": "press-de-banca-plano-en-smith",
+  "cuadro": 5,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "101-mujer/pose3": {
+  "origen": "press-de-banca-plano-en-smith",
+  "cuadro": 9,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "101-mujer/pose4": {
+  "origen": "press-de-banca-plano-en-smith",
+  "cuadro": 12,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "101-mujer/pose5": {
+  "origen": "press-de-banca-plano-en-smith",
+  "cuadro": 16,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "140-mujer/pose1": {
+  "origen": "curl-predicador-con-barra",
+  "cuadro": 0,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "140-mujer/pose2": {
+  "origen": "curl-predicador-con-barra",
+  "cuadro": 11,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "140-mujer/pose3": {
+  "origen": "curl-predicador-con-barra",
+  "cuadro": 14,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "140-mujer/pose4": {
+  "origen": "curl-predicador-con-barra",
+  "cuadro": 17,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "140-mujer/pose5": {
+  "origen": "curl-predicador-con-barra",
+  "cuadro": 24,
+  "tamano_origen": [
+   560,
+   752
+  ],
+  "escala": 1.8285714285714285,
+  "x": 0,
+  "y": 80
+ },
+ "143-mujer/pose1": {
+  "origen": "curl-bayesian-en-polea",
+  "cuadro": 0,
+  "tamano_origen": [
+   834,
+   1112
+  ],
+  "escala": 1.2278177458033572,
+  "x": 0,
+  "y": 85
+ },
+ "143-mujer/pose2": {
+  "origen": "curl-bayesian-en-polea",
+  "cuadro": 8,
+  "tamano_origen": [
+   834,
+   1112
+  ],
+  "escala": 1.2278177458033572,
+  "x": 0,
+  "y": 85
+ },
+ "143-mujer/pose3": {
+  "origen": "curl-bayesian-en-polea",
+  "cuadro": 11,
+  "tamano_origen": [
+   834,
+   1112
+  ],
+  "escala": 1.2278177458033572,
+  "x": 0,
+  "y": 85
+ },
+ "143-mujer/pose4": {
+  "origen": "curl-bayesian-en-polea",
+  "cuadro": 14,
+  "tamano_origen": [
+   834,
+   1112
+  ],
+  "escala": 1.2278177458033572,
+  "x": 0,
+  "y": 85
+ },
+ "143-mujer/pose5": {
+  "origen": "curl-bayesian-en-polea",
+  "cuadro": 19,
+  "tamano_origen": [
+   834,
+   1112
+  ],
+  "escala": 1.2278177458033572,
+  "x": 0,
+  "y": 85
+ }
+}

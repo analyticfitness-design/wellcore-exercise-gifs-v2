@@ -1,0 +1,41 @@
+archivo,estado,rama,reviso,nota
+remo-en-polea-sentado-mujer.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,
+jalon-al-pecho-agarre-cerrado-mujer.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,
+press-de-hombro-con-mancuerna.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,reemplaza la actual
+press-de-hombro-en-maquina.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,reemplaza la actual
+press-de-hombro-sentado-con-mancuernas.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,
+press-de-hombro-sentado-con-mancuernas-mujer.gif,revisada,claude/tanda-81-145-a,revisor aparte de la tanda A,
+curl-biceps-con-mancuerna.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,reemplaza la actual
+curl-biceps-con-mancuerna-mujer.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,reemplaza la actual
+curl-biceps-con-mancuerna-en-banco-inclinado-mujer.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,
+remo-en-polea-sentado.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,reemplaza la actual
+press-de-banca-inclinado-con-barra.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,reemplaza la actual
+elevacion-lateral-cruzada-en-polea-mujer.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,
+press-de-hombro-con-banda.gif,revisada,claude/tanda-81-145-b,revisor aparte de la tanda B,
+press-de-hombro-con-banda-mujer.gif,revisada,claude/tanda-81-145-c,revisor aparte de la tanda C,
+press-de-hombro-en-polea.gif,revisada,claude/tanda-81-145-c,revisor aparte de la tanda C,reemplaza la actual
+press-de-hombro-en-polea-mujer.gif,revisada,claude/tanda-81-145-c,revisor aparte de la tanda C,
+curl-biceps-en-polea-agarre-cerrado.gif,revisada,claude/tanda-81-145-c,revisor aparte de la tanda C,reemplaza la actual
+apertura-en-poleas-al-medio-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+crossover-de-pecho-en-polea-alta.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,reemplaza la actual
+fondos-pecho-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+elevacion-frontal-con-barra-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+elevacion-frontal-con-mancuerna-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+press-militar-en-smith-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+elevacion-frontal-con-banda-mujer.gif,revisada,claude/tanda-81-145-d,revisor aparte de la tanda D,
+curl-martillo-con-mancuerna-mujer.gif,revisada,claude/tanda-81-145-e,segundo revisor de la tanda E,pasa con reserva
+curl-predicador-con-barra.gif,revisada,claude/tanda-81-145-f,segundo revisor de la tanda F,rehecha con banco real (PR 12); con reserva; no usar la del PR 11
+curl-predicador-con-barra-ez.gif,revisada,claude/tanda-81-145-f,segundo revisor de la tanda F,rehecha con banco real (PR 12); con reserva; no usar la del PR 11
+press-de-banca-inclinado-con-barra-mujer.gif,revisada,claude/tanda-81-145-e,segundo revisor de la tanda E,
+press-de-banca-inclinado-en-smith-mujer.gif,revisada,claude/tanda-81-145-e,segundo revisor de la tanda E,
+press-de-banca-plano-en-smith.gif,revisada,claude/tanda-81-145-g,segundo revisor de la tanda G,"reemplaza la actual, pecho en rojo"
+press-de-banca-inclinado-en-smith.gif,revisada,claude/tanda-81-145-g,segundo revisor de la tanda G,"reemplaza la actual, pecho en rojo"
+remo-polea-para-deltoides-mujer.gif,revisada,claude/tanda-81-145-g,segundo revisor de la tanda G,rehecho; PR 13
+fondos-de-pecho-con-lastre-mujer.gif,revisada,claude/tanda-81-145-h,segundo revisor de la tanda H,PR 15
+apertura-en-poleas-al-medio.gif,revisada,claude/tanda-81-145-i,segundo revisor de la tanda I,"reemplaza la actual; PR 16"
+fondos-de-pecho-con-lastre.gif,revisada,claude/tanda-81-145-i,segundo revisor de la tanda I,"reemplaza la actual; PR 16"
+elevacion-lateral-cruzada-en-polea.gif,revisada,claude/tanda-81-145-j,segundo revisor de la tanda J,"reemplaza la actual; PR 18"
+curl-bayesian-en-polea.gif,revisada,claude/tanda-81-145-j,segundo revisor de la tanda J,"reemplaza la actual; PR 18"
+fondos-pecho.gif,revisada,claude/tanda-81-145-k,segundo revisor de la tanda K,"reemplaza la actual; PR 20"
+curl-martillo-en-polea-con-cuerda-mujer.gif,revisada,claude/tanda-81-145-k,segundo revisor de la tanda K,"reemplaza la actual; PR 20; con reserva"
+curl-martillo-en-polea-con-cuerda.gif,revisada,claude/tanda-81-145-l,segundo revisor de la tanda L,"reemplaza la actual (salía la mujer); PR 22"
