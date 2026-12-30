@@ -15,10 +15,10 @@ Dani pidió cerrar los hilos y seguir por el CLI. No queda ningún agente corrie
 |---|---|---|
 | 5 | 10 | Unido |
 | 14 | 46 | Unido |
-| 24 | 16 de 22 | Sexta entrega |
-| 29 | 12 de 14 (commit e92b8d77e2) | Séptima entrega; revisar si ya se unió |
+| 24 | 16 de 22 | Unido; sexta entrega |
+| 29 | 12 de 14 (commit e92b8d77e2) | Unido; séptima entrega |
 
-No se cambian los archivos aprobados: están atados a sus bytes. Al unir el 24 y el 29, ojo con las devueltas que pisen archivos que ya están en la app.
+No se cambian los archivos aprobados: están atados a sus bytes. Sin comprobar: si al unir el 24 y el 29 las ocho devueltas quedaron por fuera de main o entraron; mirarlo antes de subir.
 
 ## A medias: 26, en `a-medias/`
 Todas las corrigió o armó un agente con su propia revisión. **A ninguna de las 24 primeras le hicieron la segunda revisión.**
@@ -57,7 +57,7 @@ El movimiento de las dos está bien: es solo limpieza.
 1. Segunda revisión de las 24 de `a-medias/` que no son del PR 29. En cada tanda ha vuelto entre un tercio y la mitad.
 2. Limpiar las dos del PR 29.
 3. Pasar a `.gif` con `programas/gif2.py`, y correr `guia/revisar-tanda.py`.
-4. PR nuevo en el banco. Las dos del PR 29 van sobre la rama de ese PR si aún no se unió.
+4. PR nuevo en el banco, desde `main`, con `.webp` y `.gif`.
 5. Posturas de Codex, en la fila única de los tres grupos. Después, las cuatro sin empezar.
 
 ## Decisiones de Dani que mandan
